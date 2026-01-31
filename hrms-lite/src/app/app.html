@@ -1,0 +1,33 @@
+<header class="border-b bg-white">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+    <div class="flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-slate-900 text-white">
+        HR
+      </div>
+      <div>
+        <h1 class="text-lg font-semibold text-slate-900">HRMS</h1>
+        <p class="text-xs text-slate-500">Human Resource Management System</p>
+      </div>
+    </div>
+
+    <nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+      <a class="transition hover:text-slate-900" routerLink="/employees">Employees</a>
+      <a class="transition hover:text-slate-900" routerLink="/attendance">Manage Attendance</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <button class="hidden rounded-md border border-slate-200 px-3 py-2 text-sm text-slate-600 transition hover:bg-slate-50 md:inline-flex">
+        Help
+      </button>
+      <div class="flex items-center gap-2">
+        <div class="h-9 w-9 rounded-full bg-slate-200"></div>
+        <div class="hidden text-sm md:block">
+          <p class="font-medium text-slate-900">Ayush Sharma</p>
+          <p class="text-xs text-slate-500">HR Admin</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<router-outlet></router-outlet>
